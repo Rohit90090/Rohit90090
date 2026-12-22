@@ -1,4 +1,6 @@
-<!-- Profile README for Rohit90090 -->
+<div align="center">
+  <img src="Neon%20Data%20Analytics%20Banner.png" width="100%" alt="Rohit Gothwal - Data Analytics and AI Banner"/>
+</div><!-- Profile README for Rohit90090 -->
 
 <div align="center">
 
