@@ -101,6 +101,22 @@ Revenue forecasting, anomaly detection and business root-cause analysis.
 
 ---
 
+---
+
+## 📊 E-Commerce Analytics Project Showcase
+
+### Revenue Dashboard
+![Revenue Dashboard](https://raw.githubusercontent.com/Rohit90090/e-commerce-revenue-root-cause-forecasting/main/assets/dashboard.png)
+
+### Revenue Forecasting
+![Revenue Forecast](https://raw.githubusercontent.com/Rohit90090/e-commerce-revenue-root-cause-forecasting/main/assets/forecast.png)
+
+### Root Cause Analysis
+![Root Cause Analysis](https://raw.githubusercontent.com/Rohit90090/e-commerce-revenue-root-cause-forecasting/main/assets/root-cause.png)
+
+[Explore Full Project](https://github.com/Rohit90090/e-commerce-revenue-root-cause-forecasting)
+
+
 ## 🛠️ Technical Skills
 
 ### Programming & Query Languages
@@ -124,15 +140,22 @@ Revenue forecasting, anomaly detection and business root-cause analysis.
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 
-## GitHub Overview
+---
+
+## 📈 GitHub Statistics
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rohit90090&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rohit90090&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rohit90090&layout=compact&hide_border=true&theme=github_dark)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rohit90090&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Rohit90090&theme=tokyonight&hide_border=true)
 
 </div>
+
+
+ 
 
 ## Let's Connect
 
