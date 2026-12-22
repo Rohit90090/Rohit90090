@@ -73,6 +73,32 @@ A retail analytics and machine-learning project exploring demand patterns and pr
 - **Data Analytics & Artificial Intelligence Professional Training** — AcceleratorX, Bengaluru
 - **AWS Powered by Forage** — Certificate
 
+
+## 🚀 Featured Projects
+
+### 1. AI Business Decision Simulator
+Business analytics, demand prediction and AI-powered decision support.
+
+**Tech Stack:** Python | Pandas | Machine Learning
+
+[View Project](https://github.com/Rohit90090/ai-business-decision-simulator)
+
+### 2. AI Data Analyst Agent
+Natural-language data analysis with automated charts, KPIs and reports.
+
+**Tech Stack:** Python | Streamlit | Pandas | OpenAI
+
+[View Project](https://github.com/Rohit90090/ai-data-analyst-agent)
+
+### 3. E-Commerce Revenue Root Cause & Forecasting
+Revenue forecasting, anomaly detection and business root-cause analysis.
+
+**Tech Stack:** Python | SQL | Pandas | Scikit-learn
+
+[View Project](https://github.com/Rohit90090/e-commerce-revenue-root-cause-forecasting)
+
+---
+
 ## GitHub Overview
 
 <div align="center">
