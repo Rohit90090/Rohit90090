@@ -1,16 +1,97 @@
-## Hi there 👋
+<!-- Profile README for Rohit90090 -->
 
-<!--
-**Rohit90090/Rohit90090** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Rohit Gothwal
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Data Analyst | Python | SQL | Power BI | Applied AI
+
+Turning complex data into clear insights and practical business decisions.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohit-gothwal-8858b5290)
+[![GitHub](https://img.shields.io/badge/GitHub-Rohit90090-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rohit90090)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rohitgothwal59@gmail.com)
+
+</div>
+
+---
+
+## About Me
+
+I'm a BCA graduate focused on **Data Analytics, Business Intelligence, and applied AI**. I enjoy working with data end to end — from cleaning and exploration to visualization, forecasting, and communicating useful findings.
+
+- Building analytics projects with Python, SQL, Power BI, and machine learning.
+- Interested in solving business problems through data and clear storytelling.
+- Currently strengthening my skills through hands-on portfolio projects.
+
+## Technical Skills
+
+| Area | Tools & Technologies |
+|---|---|
+| Programming & Analysis | Python, Pandas, NumPy |
+| Databases | SQL, MySQL |
+| Visualization & BI | Power BI, Tableau, Matplotlib, Plotly |
+| Analytics | Excel, Statistics, Data Cleaning, Exploratory Data Analysis |
+| Machine Learning | Scikit-learn, Regression, Classification, Forecasting |
+| Apps & Workflow | Streamlit, Jupyter Notebook, Git, GitHub |
+
+## Featured Projects
+
+### 1. AI Data Analyst Agent
+An AI-powered Streamlit application that lets users explore uploaded data using natural-language questions, with Pandas-based analysis, charts, KPIs, and reports.
+
+**Tech:** Python, Streamlit, Pandas, OpenAI API
+
+[View repository](https://github.com/Rohit90090/ai-data-analyst-agent)
+
+### 2. E-Commerce Revenue Root Cause & Forecasting
+An end-to-end analytics project focused on revenue performance, root-cause analysis, anomaly detection, and demand/revenue forecasting.
+
+**Tech:** Python, SQL, Pandas, Scikit-learn, Plotly
+
+[View repository](https://github.com/Rohit90090/e-commerce-revenue-root-cause-forecasting)
+
+### 3. AI Business Decision Simulator
+A retail analytics and machine-learning project exploring demand patterns and predictive insights to support business decisions.
+
+**Tech:** Python, Pandas, Machine Learning, Jupyter Notebook
+
+[View repository](https://github.com/Rohit90090/ai-business-decision-simulator)
+
+## More Projects
+
+- [SQL Customer Segmentation Analysis](https://github.com/Rohit90090/sql-customer-segmentation-analysis)
+- [Marketing Campaign Dashboard](https://github.com/Rohit90090/Marketing-Campaign-Dashboard)
+- [Customer Churn Prediction](https://github.com/Rohit90090/customer-churn-prediction)
+- [Data Analytics Capstone Project](https://github.com/Rohit90090/Data-Analytics-Capstone-Project)
+
+## Education & Training
+
+- **Bachelor of Computer Applications (BCA)** — University of Commerce College, Jaipur (2025)
+- **Data Analytics & Artificial Intelligence Professional Training** — AcceleratorX, Bengaluru
+- **AWS Powered by Forage** — Certificate
+
+## GitHub Overview
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rohit90090&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rohit90090&layout=compact&hide_border=true&theme=github_dark)
+
+</div>
+
+## Let's Connect
+
+I'm open to **entry-level Data Analyst and Junior Data Analyst opportunities**, collaboration, and learning from the data community.
+
+- LinkedIn: [rohit-gothwal](https://www.linkedin.com/in/rohit-gothwal-8858b5290)
+- Email: [rohitgothwal59@gmail.com](mailto:rohitgothwal59@gmail.com)
+
+---
+
+<div align="center">
+
+*Thanks for visiting my profile!*
+
+</div>
